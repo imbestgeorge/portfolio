@@ -40,7 +40,7 @@ const contacts = [
   {
     icon: 'bi-linkedin',
     value: 'George Aguiar',
-    href: 'https://www.linkedin.com/in/george-aguiar-7ab88a311/',
+    href: 'https://www.linkedin.com/in/george-aguiar/',
     ariaKey: 'linkedin',
     external: true,
   },

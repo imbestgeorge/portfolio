@@ -586,27 +586,34 @@ const getVisibleProjects = (category) => {
 const education = [
   {
     role: {
-      en: 'Automation, Robotics and Industrial Control',
-      pt: 'Automação, Robótica e Controlo Industrial',
+      en: 'HPTC in Automation, Robotics and Industrial Control (Level 5)',
+      pt: 'CTeSP em Automação, Robótica e Controlo Industrial (Nível 5)',
     },
     entity: {
-      en: 'Polytechnic University of Setúbal',
-      pt: 'Universidade Politécnica de Setúbal',
+      en: 'Setúbal School of Technology - IPS',
+      pt: 'Escola Superior de Tecnologia de Setúbal - IPS',
     },
-    date: '2026 - 2028',
+    date: {
+      en: 'Set 2026 - Present',
+      pt: 'Set 2026 - Presente',
+    },
+    link: 'https://estsetubal.unips.pt/estudar/ctesp/arci/',
     logo: unipsLogo,
     logoAlt: 'Universidade Politécnica de Setúbal logo',
   },
   {
     role: {
-      en: 'Computer Systems Technician',
-      pt: 'Técnico de Sistemas Informáticos',
+      en: 'VC in IT Technician - Information Systems (Level 4)',
+      pt: 'CP em Técnico de Informática - Sistemas de Informação (Nível 4)',
     },
     entity: {
-      en: 'Secondary School of Santo André',
+      en: 'Santo André Secondary School',
       pt: 'Escola Secundária de Santo André',
     },
-    date: '2023 - 2026',
+    date: {
+      en: 'Set 2023 - Jul 2026',
+      pt: 'Set 2023 - Jul 2026',
+    },
     logo: aesaLogo,
     logoAlt: 'Escola Secundaria de Santo Andre logo',
   },
@@ -1091,7 +1098,13 @@ function PortfolioPage({ locale, page = 'home' }) {
                                   </div>
                                   <div className="col ps-3">
                                     <h3 className="lead fw-bold mb-1">
-                                      {item.role[locale]}
+                                      {item.link ? (
+                                        <a href={item.link} target="_blank" rel="noreferrer" className="text-primary">
+                                          {item.role[locale]}
+                                        </a>
+                                      ) : (
+                                        item.role[locale]
+                                      )}
                                     </h3>
                                     <p className="lead fw-bold mb-1">{item.entity[locale]}</p>
                                     <p className="lead fw-semibold mb-0">{item.date?.[locale] ?? item.date}</p>
