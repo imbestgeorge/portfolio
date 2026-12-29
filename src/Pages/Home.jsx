@@ -215,6 +215,23 @@ const technologyIcons = {
 
 const projects = [
   {
+    title: 'LimaGroup',
+    category: 'Software',
+    description: {
+      en: 'A consulting company that helps other businesses grow, organize processes, and find better solutions for their operations.',
+      pt: 'Uma empresa de consultoria que ajuda outros negócios a crescer, organizar processos e encontrar melhores soluções para as suas operações.',
+    },
+    galleryImages: [
+      { src: limagroupProject1, alt: 'LimaGroup home page preview' },
+      { src: limagroupProject2, alt: 'LimaGroup services page preview' },
+      { src: limagroupProject3, alt: 'LimaGroup consulting page preview' },
+      { src: limagroupProject4, alt: 'LimaGroup contact page preview' },
+      { src: limagroupProject5, alt: 'LimaGroup mobile page preview' },
+    ],
+    technologies: ['HTML', 'SCSS', 'TypeScript', 'Angular', 'Node.js', 'MySQL', 'GitHub'],
+    websiteUrl: null,
+  },
+  {
     title: 'Waspee',
     category: 'Software',
     description: {
@@ -301,23 +318,6 @@ const projects = [
       },
     ],
     technologies: ['HTML', 'CSS', 'JavaScript', 'Supabase', 'PostgreSQL'],
-    websiteUrl: null,
-  },
-  {
-    title: 'LimaGroup',
-    category: 'Software',
-    description: {
-      en: 'A consulting company that helps other businesses grow, organize processes, and find better solutions for their operations.',
-      pt: 'Uma empresa de consultoria que ajuda outros negócios a crescer, organizar processos e encontrar melhores soluções para as suas operações.',
-    },
-    galleryImages: [
-      { src: limagroupProject1, alt: 'LimaGroup home page preview' },
-      { src: limagroupProject2, alt: 'LimaGroup services page preview' },
-      { src: limagroupProject3, alt: 'LimaGroup consulting page preview' },
-      { src: limagroupProject4, alt: 'LimaGroup contact page preview' },
-      { src: limagroupProject5, alt: 'LimaGroup mobile page preview' },
-    ],
-    technologies: ['HTML', 'SCSS', 'TypeScript', 'Angular', 'Node.js', 'MySQL', 'GitHub'],
     websiteUrl: null,
   },
   {
