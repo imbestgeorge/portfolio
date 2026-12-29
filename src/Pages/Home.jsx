@@ -19,6 +19,10 @@ import barbeariaCarvalhoProject6 from '../assets/Projects/barbeariacarvalho6.png
 import cpamProject1 from '../assets/Projects/cpam1.png'
 import cpamProject2 from '../assets/Projects/cpam2.png'
 import cpamProject3 from '../assets/Projects/cpam3.png'
+import despachaProfile from '../assets/Projects/despacha0.png'
+import despachaAutofill from '../assets/Projects/despacha1.png'
+import despachaEmail from '../assets/Projects/despacha2.png'
+import despachaDraft from '../assets/Projects/despacha3.png'
 import eqavetProject1 from '../assets/Projects/eqavet1.png'
 import eqavetProject2 from '../assets/Projects/eqavet2.png'
 import eqavetProject3 from '../assets/Projects/eqavet3.png'
@@ -120,6 +124,12 @@ const homeText = {
     experienceTitle: 'Work Experience',
     projectsTitle: 'Projects',
     projectCategoryLabel: 'Select project category',
+    projectList: 'Project list',
+    projectGallery: (title) => `${title} preview carousel`,
+    projectPreview: (title, number) => `${title} preview ${number}`,
+    openPreview: (alt) => `Open ${alt}`,
+    previousImage: (title) => `Previous ${title} image`,
+    nextImage: (title) => `Next ${title} image`,
     madeWith: 'Made With:',
     viewWebsite: 'View Website',
     projectOptions: {
@@ -143,6 +153,12 @@ const homeText = {
     experienceTitle: 'Experiência Profissional',
     projectsTitle: 'Projetos',
     projectCategoryLabel: 'Selecionar categoria de projeto',
+    projectList: 'Lista de projetos',
+    projectGallery: (title) => `Galeria de imagens de ${title}`,
+    projectPreview: (title, number) => `Imagem ${number} de ${title}`,
+    openPreview: (alt) => `Abrir imagem de ${alt}`,
+    previousImage: (title) => `Imagem anterior de ${title}`,
+    nextImage: (title) => `Imagem seguinte de ${title}`,
     madeWith: 'Feito Com:',
     viewWebsite: 'Ver Website',
     projectOptions: {
@@ -199,23 +215,6 @@ const technologyIcons = {
 
 const projects = [
   {
-    title: 'LimaGroup',
-    category: 'Software',
-    description: {
-      en: 'A consulting company that helps other businesses grow, organize processes, and find better solutions for their operations.',
-      pt: 'Uma empresa de consultoria que ajuda outros negócios a crescer, organizar processos e encontrar melhores soluções para as suas operações.',
-    },
-    galleryImages: [
-      { src: limagroupProject1, alt: 'LimaGroup home page preview' },
-      { src: limagroupProject2, alt: 'LimaGroup services page preview' },
-      { src: limagroupProject3, alt: 'LimaGroup consulting page preview' },
-      { src: limagroupProject4, alt: 'LimaGroup contact page preview' },
-      { src: limagroupProject5, alt: 'LimaGroup mobile page preview' },
-    ],
-    technologies: ['HTML', 'SCSS', 'TypeScript', 'Angular', 'Node.js', 'MySQL', 'GitHub'],
-    websiteUrl: null,
-  },
-  {
     title: 'Waspee',
     category: 'Software',
     description: {
@@ -265,6 +264,63 @@ const projects = [
     websiteUrl: 'https://letsfindpeople.com',
   },
   {
+    title: 'Despacha',
+    category: 'Software',
+    description: {
+      en: 'A browser extension that uses your profile to autofill job application forms and draft emails in Gmail with your CV attached.',
+      pt: 'Uma extensão de navegador que usa os dados do seu perfil para preencher automaticamente formulários de candidatura e preparar emails no Gmail com o seu CV em anexo.',
+    },
+    galleryImages: [
+      {
+        src: despachaProfile,
+        alt: {
+          en: 'Despacha profile alongside a blank application form',
+          pt: 'Perfil do Despacha ao lado de um formulário de candidatura em branco',
+        },
+      },
+      {
+        src: despachaAutofill,
+        alt: {
+          en: 'Despacha autofilling a job application form',
+          pt: 'Despacha a preencher automaticamente um formulário de candidatura',
+        },
+      },
+      {
+        src: despachaEmail,
+        alt: {
+          en: 'Despacha preparing an application email from a job listing',
+          pt: 'Despacha a preparar um email de candidatura a partir de uma oferta de emprego',
+        },
+      },
+      {
+        src: despachaDraft,
+        alt: {
+          en: 'Job application draft in Gmail with a CV attached',
+          pt: 'Rascunho de uma candidatura no Gmail com o CV em anexo',
+        },
+      },
+    ],
+    technologies: ['HTML', 'CSS', 'JavaScript', 'Supabase', 'PostgreSQL'],
+    websiteUrl: null,
+  },
+  {
+    title: 'LimaGroup',
+    category: 'Software',
+    description: {
+      en: 'A consulting company that helps other businesses grow, organize processes, and find better solutions for their operations.',
+      pt: 'Uma empresa de consultoria que ajuda outros negócios a crescer, organizar processos e encontrar melhores soluções para as suas operações.',
+    },
+    galleryImages: [
+      { src: limagroupProject1, alt: 'LimaGroup home page preview' },
+      { src: limagroupProject2, alt: 'LimaGroup services page preview' },
+      { src: limagroupProject3, alt: 'LimaGroup consulting page preview' },
+      { src: limagroupProject4, alt: 'LimaGroup contact page preview' },
+      { src: limagroupProject5, alt: 'LimaGroup mobile page preview' },
+    ],
+    technologies: ['HTML', 'SCSS', 'TypeScript', 'Angular', 'Node.js', 'MySQL', 'GitHub'],
+    websiteUrl: null,
+  },
+  {
     title: 'AESA FCT Docs',
     category: 'Software',
     description: {
@@ -296,6 +352,21 @@ const projects = [
     websiteUrl: 'https://eqavet.aesa.edu.pt/eqavet',
   },
   {
+    title: 'CPASM',
+    category: 'Software',
+    description: {
+      en: 'A website for a church in Moita, Portugal, where visitors can view information, contacts, schedules, and news.',
+      pt: 'Um website para uma igreja na Moita, Portugal, onde visitantes podem ver informações, contactos, horários e notícias.',
+    },
+    galleryImages: [
+      { src: cpamProject1, alt: 'CPASM home page preview' },
+      { src: cpamProject2, alt: 'CPASM content page preview' },
+      { src: cpamProject3, alt: 'CPASM contact page preview' },
+    ],
+    technologies: ['HTML', 'CSS', 'Bootstrap', 'PHP', 'MySQL', 'GitHub'],
+    websiteUrl: 'https://cpasmoita.pt',
+  },
+  {
     title: 'TheSinCheck',
     category: 'Software',
     description: {
@@ -312,21 +383,6 @@ const projects = [
     technologies: ['HTML', 'CSS', 'Bootstrap', 'TypeScript', 'React', 'Node.js', 'PostgreSQL', 'GitHub'],
     repoUrl: 'https://github.com/imbestgeorge/thesincheck',
     websiteUrl: 'https://www.thesincheck.com/',
-  },
-  {
-    title: 'CPASM',
-    category: 'Business',
-    description: {
-      en: 'A website for a church in Moita, Portugal, where visitors can view information, contacts, schedules, and news.',
-      pt: 'Um website para uma igreja na Moita, Portugal, onde visitantes podem ver informações, contactos, horários e notícias.',
-    },
-    galleryImages: [
-      { src: cpamProject1, alt: 'CPASM home page preview' },
-      { src: cpamProject2, alt: 'CPASM content page preview' },
-      { src: cpamProject3, alt: 'CPASM contact page preview' },
-    ],
-    technologies: ['HTML', 'CSS', 'Bootstrap', 'PHP', 'MySQL', 'GitHub'],
-    websiteUrl: 'https://cpasmoita.pt',
   },
   {
     title: 'Barbearia Carvalho',
@@ -740,6 +796,7 @@ function PortfolioPage({ locale, page = 'home' }) {
   )
   const showProjectScrollbar = visibleProjects.length >= 4
   const activePreviewImage = imagePreview?.images?.[imagePreview.index]
+  const getImageAlt = ({ alt }) => typeof alt === 'string' ? alt : alt[locale]
 
   const updateImagePreviewByStep = useCallback((step) => {
     setImagePreview((currentPreview) => {
@@ -1187,12 +1244,13 @@ function PortfolioPage({ locale, page = 'home' }) {
           <div className="project-scroll-shell">
             <div
               className="project-scroll"
-              aria-label="Project list"
+              aria-label={text.projectList}
               ref={projectScrollRef}
             >
               {visibleProjects.map((project, index) => {
                 const carouselId = `projectCarousel${index}`
                 const useDarkCarouselControls =
+                  project.title === 'Despacha' ||
                   project.title === 'Waspee' ||
                   project.title === 'LetsFindPeople' ||
                   project.title === 'AESA FCT Docs' ||
@@ -1229,7 +1287,7 @@ function PortfolioPage({ locale, page = 'home' }) {
                           id={carouselId}
                           className={`carousel slide project-cover-carousel ${useDarkCarouselControls ? 'carousel-dark' : ''
                             }`}
-                          aria-label={`${project.title} preview carousel`}
+                          aria-label={text.projectGallery(project.title)}
                         >
                           <div className="carousel-indicators">
                             {project.galleryImages.map((image, imageIndex) => (
@@ -1239,9 +1297,8 @@ function PortfolioPage({ locale, page = 'home' }) {
                                 data-bs-slide-to={imageIndex}
                                 className={imageIndex === 0 ? 'active' : undefined}
                                 aria-current={imageIndex === 0 ? 'true' : undefined}
-                                aria-label={`${project.title} preview ${imageIndex + 1
-                                  }`}
-                                key={image.alt}
+                                aria-label={text.projectPreview(project.title, imageIndex + 1)}
+                                key={image.src}
                               ></button>
                             ))}
                           </div>
@@ -1251,7 +1308,7 @@ function PortfolioPage({ locale, page = 'home' }) {
                               <div
                                 className={`carousel-item ${imageIndex === 0 ? 'active' : ''
                                   }`}
-                                key={image.alt}
+                                key={image.src}
                               >
                                 <button
                                   className="project-image-preview-button"
@@ -1263,12 +1320,12 @@ function PortfolioPage({ locale, page = 'home' }) {
                                       title: project.title,
                                     })
                                   }
-                                  aria-label={`Open ${image.alt}`}
+                                  aria-label={text.openPreview(getImageAlt(image))}
                                 >
                                   <img
                                     className="d-block w-100 project-cover-image"
                                     src={image.src}
-                                    alt={image.alt}
+                                    alt={getImageAlt(image)}
                                   />
                                 </button>
                               </div>
@@ -1280,7 +1337,7 @@ function PortfolioPage({ locale, page = 'home' }) {
                             type="button"
                             data-bs-target={`#${carouselId}`}
                             data-bs-slide="prev"
-                            aria-label={`Previous ${project.title} preview`}
+                            aria-label={text.previousImage(project.title)}
                           >
                             <span
                               className="carousel-control-prev-icon"
@@ -1292,7 +1349,7 @@ function PortfolioPage({ locale, page = 'home' }) {
                             type="button"
                             data-bs-target={`#${carouselId}`}
                             data-bs-slide="next"
-                            aria-label={`Next ${project.title} preview`}
+                            aria-label={text.nextImage(project.title)}
                           >
                             <span
                               className="carousel-control-next-icon"
@@ -1398,7 +1455,7 @@ function PortfolioPage({ locale, page = 'home' }) {
                   className="project-image-modal-action project-image-modal-prev"
                   type="button"
                   onClick={() => updateImagePreviewByStep(-1)}
-                  aria-label={`Previous ${imagePreview.title} image`}
+                  aria-label={text.previousImage(imagePreview.title)}
                 >
                   <span
                     className="carousel-control-prev-icon"
@@ -1409,7 +1466,7 @@ function PortfolioPage({ locale, page = 'home' }) {
                   className="project-image-modal-action project-image-modal-next"
                   type="button"
                   onClick={() => updateImagePreviewByStep(1)}
-                  aria-label={`Next ${imagePreview.title} image`}
+                  aria-label={text.nextImage(imagePreview.title)}
                 >
                   <span
                     className="carousel-control-next-icon"
@@ -1421,7 +1478,7 @@ function PortfolioPage({ locale, page = 'home' }) {
             <img
               className="project-image-modal-image"
               src={activePreviewImage.src}
-              alt={activePreviewImage.alt}
+              alt={getImageAlt(activePreviewImage)}
             />
           </div>
         </div>
